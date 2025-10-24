@@ -1,0 +1,11 @@
+transformers
+datasets
+evaluate
+scikit-learn
+torch
+numpy
+tqdm
+pandas
+sentence-transformers
+huggingface-hub
+pykan
